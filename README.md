@@ -2,7 +2,7 @@
 
 The **Secure File Sharing System** allows users to upload, encrypt, store, and share files safely. It protects confidentiality, integrity, and controlled access using encryption, authentication, OTP verification, role-based authorization, and an AI-powered security layer.
 
-This project demonstrates real-world security practices used in modern web applications, including file encryption, secure sharing, live admin alerts, anomaly detection, and AI-based Data Loss Prevention (DLP). The original project overview emphasized secure upload, encryption, sharing, JWT authentication, Google OAuth, OTP verification, admin access, rate limiting, and centralized security controls. :contentReference[oaicite:1]{index=1}
+This project demonstrates real-world security practices used in modern web applications, including file encryption, secure sharing, live admin alerts, anomaly detection, and AI-based Data Loss Prevention (DLP). The original project overview emphasized secure upload, encryption, sharing, JWT authentication, Google OAuth, OTP verification, admin access, rate limiting, and centralized security controls.
 
 ---
 
