@@ -446,47 +446,88 @@ Key mechanisms include:
 
 ## Screenshots
 
-### Authentication
+The following screenshots showcase the application's authentication, file management, secure sharing, and administrative monitoring interfaces.
+
+### 1. Authentication
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Login Page</b>
+      <br/><br/>
+      <img src="screenshots/auth-login-wide.png" width="100%" alt="Login Page"/>
+    </td>
+    <td align="center" width="50%">
+      <b>Registration Page</b>
+      <br/><br/>
+      <img src="screenshots/auth-register-new.png" width="100%" alt="Registration Page"/>
+    </td>
+  </tr>
+</table>
+
+### 2. User Dashboard
 
 <p align="center">
-  <img src="screenshots/auth-login-wide.png" width="45%" alt="Login Page" />
-  <img src="screenshots/auth-register-new.png" width="45%" alt="Registration Page" />
+  <b>Main Dashboard</b>
+  <br/><br/>
+  <img src="screenshots/preview-dashboard.png" width="90%" alt="User Dashboard"/>
 </p>
 
-### User Dashboard and File Management
+### 3. File Management
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>File Upload</b>
+      <br/><br/>
+      <img src="screenshots/preview-upload.png" width="100%" alt="File Upload Interface"/>
+    </td>
+    <td align="center" width="50%">
+      <b>File Download</b>
+      <br/><br/>
+      <img src="screenshots/file-download.png" width="100%" alt="File Download Interface"/>
+    </td>
+  </tr>
+</table>
+
+### 4. Secure File Sharing and OTP Verification
 
 <p align="center">
-  <img src="screenshots/preview-dashboard.png" width="80%" alt="User Dashboard" />
+  <b>OTP Verification</b>
+  <br/><br/>
+  <img src="screenshots/otp-verify.png" width="65%" alt="OTP Verification"/>
 </p>
+
+### 5. Administrative Dashboard
 
 <p align="center">
-  <img src="screenshots/preview-upload.png" width="45%" alt="File Upload" />
-  <img src="screenshots/file-download.png" width="45%" alt="File Download" />
+  <b>Admin Dashboard and Security Monitoring</b>
+  <br/><br/>
+  <img src="screenshots/admin-dashboard.png" width="90%" alt="Admin Dashboard"/>
 </p>
 
-### OTP Verification
+### 6. User and File Administration
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>User Management</b>
+      <br/><br/>
+      <img src="screenshots/users-data.png" width="100%" alt="Registered Users"/>
+    </td>
+    <td align="center" width="50%">
+      <b>File Management</b>
+      <br/><br/>
+      <img src="screenshots/files.png" width="100%" alt="Administrative File Management"/>
+    </td>
+  </tr>
+</table>
+
+### 7. System Architecture
 
 <p align="center">
-  <img src="screenshots/otp-verify.png" width="60%" alt="OTP Verification" />
+  <img src="screenshots/Architecture.png" width="100%" alt="Secure File Sharing System Architecture"/>
 </p>
-
-### Administrative Dashboard
-
-<p align="center">
-  <img src="screenshots/admin-dashboard.png" width="80%" alt="Admin Dashboard" />
-</p>
-
-<p align="center">
-  <img src="screenshots/users-data.png" width="45%" alt="Registered Users" />
-  <img src="screenshots/files.png" width="45%" alt="File Management" />
-</p>
-
-### System Architecture
-
-<p align="center">
-  <img src="screenshots/Architecture.png" width="90%" alt="System Architecture Diagram" />
-</p>
-
 ---
 
 ## Project Structure
